@@ -621,6 +621,11 @@
 .sb-social-instagram {
   padding: 0;
   overflow: hidden;
+  gap: 0;
+}
+
+.sb-ig-card-header {
+  padding: 24px 24px 20px;
 }
 
 .sb-ig-post {

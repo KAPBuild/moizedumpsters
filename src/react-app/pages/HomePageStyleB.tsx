@@ -453,6 +453,27 @@ export const HomePageStyleB = () => {
             </div>
 
             <div className="sb-social-card sb-social-instagram">
+              <div className="sb-social-card-header sb-ig-card-header">
+                <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="igGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                      <stop offset="0%" stopColor="#feda75"/>
+                      <stop offset="25%" stopColor="#fa7e1e"/>
+                      <stop offset="50%" stopColor="#d62976"/>
+                      <stop offset="75%" stopColor="#962fbf"/>
+                      <stop offset="100%" stopColor="#4f5bd5"/>
+                    </linearGradient>
+                  </defs>
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="url(#igGrad)"/>
+                  <rect x="5.5" y="5.5" width="13" height="13" rx="3.5" ry="3.5" fill="none" stroke="white" strokeWidth="1.7"/>
+                  <circle cx="12" cy="12" r="3.2" fill="none" stroke="white" strokeWidth="1.7"/>
+                  <circle cx="16.5" cy="7.5" r="1" fill="white"/>
+                </svg>
+                <div>
+                  <div className="sb-social-card-title">Instagram</div>
+                  <a href="https://www.instagram.com/moizedumpsters" target="_blank" rel="noopener noreferrer" className="sb-social-handle">@moizedumpsters</a>
+                </div>
+              </div>
               <div className="sb-ig-post">
                 <div className="sb-ig-post-header">
                   <div className="sb-ig-avatar">
