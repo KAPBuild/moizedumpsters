@@ -1359,5 +1359,13 @@ a.sb-contact-detail-item:hover {
   .sb-form-row { grid-template-columns: 1fr; }
   .sb-contact-form-wrap { padding: 24px 20px; }
   .sb-social-card { padding: 20px; }
-  .sb-fb-embed iframe { height: 600px; }
+  .sb-fb-embed { position: relative; }
+  .sb-fb-embed iframe { height: 600px; pointer-events: none; }
+  .sb-fb-embed::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: transparent;
+    touch-action: pan-y;
+  }
 }
