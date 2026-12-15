@@ -9,6 +9,12 @@ export const HomePageStyleB = () => {
   const [contactLoading, setContactLoading] = useState(false);
   const heroRef = useRef<HTMLElement>(null);
   const heroBgRef = useRef<HTMLDivElement>(null);
+  const [fbPluginWidth] = useState(() => {
+    if (typeof window === 'undefined') return 500;
+    // Account for section padding + card padding on narrower viewports
+    const available = window.innerWidth < 1024 ? window.innerWidth - 80 : 460;
+    return Math.max(180, Math.min(500, Math.floor(available)));
+  });
 
   useEffect(() => {
     const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
@@ -431,8 +437,8 @@ export const HomePageStyleB = () => {
               <div className="sb-fb-embed">
                 <iframe
                   title="Moize Dumpsters on Facebook"
-                  src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fmoizedumpsters&tabs=timeline&width=500&height=720&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"
-                  width="500"
+                  src={`https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fmoizedumpsters&tabs=timeline&width=${fbPluginWidth}&height=720&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true`}
+                  width={fbPluginWidth}
                   height="720"
                   style={{ border: 'none', overflow: 'hidden' }}
                   scrolling="no"
