@@ -409,6 +409,84 @@ export const HomePageStyleB = () => {
         </div>
       </section>
 
+      {/* SOCIAL FEED */}
+      <section className="sb-social">
+        <div className="sb-section-inner">
+          <div className="sb-section-header">
+            <span className="sb-tag">STAY CONNECTED</span>
+            <h2 className="sb-section-title">Follow Us On Social</h2>
+            <p className="sb-section-sub">See our latest jobs, tips, and community updates — right from Moize Dumpsters.</p>
+          </div>
+          <div className="sb-social-grid">
+            <div className="sb-social-card sb-social-facebook">
+              <div className="sb-social-card-header">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="#1877F2" aria-hidden="true">
+                  <path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/>
+                </svg>
+                <div>
+                  <div className="sb-social-card-title">Facebook</div>
+                  <a href="https://www.facebook.com/moizedumpsters" target="_blank" rel="noopener noreferrer" className="sb-social-handle">@moizedumpsters</a>
+                </div>
+              </div>
+              <div className="sb-fb-embed">
+                <iframe
+                  title="Moize Dumpsters on Facebook"
+                  src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fmoizedumpsters&tabs=timeline&width=500&height=720&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"
+                  width="500"
+                  height="720"
+                  style={{ border: 'none', overflow: 'hidden' }}
+                  scrolling="no"
+                  frameBorder="0"
+                  allowFullScreen={true}
+                  allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                ></iframe>
+              </div>
+              <a href="https://www.facebook.com/moizedumpsters" target="_blank" rel="noopener noreferrer" className="sb-social-btn sb-social-btn-fb">
+                Visit Our Facebook →
+              </a>
+            </div>
+
+            <div className="sb-social-card sb-social-instagram">
+              <div className="sb-ig-post">
+                <div className="sb-ig-post-header">
+                  <div className="sb-ig-avatar">
+                    <img src="/images/logo-purple.png" alt="Moize Dumpsters" />
+                  </div>
+                  <div className="sb-ig-post-userinfo">
+                    <a href="https://www.instagram.com/moizedumpsters" target="_blank" rel="noopener noreferrer" className="sb-ig-username">moizedumpsters</a>
+                    <span className="sb-ig-location">Capital Region, NY</span>
+                  </div>
+                  <svg className="sb-ig-more" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/>
+                  </svg>
+                </div>
+                <a href="https://www.instagram.com/moizedumpsters" target="_blank" rel="noopener noreferrer" className="sb-ig-post-image" style={{ backgroundImage: "url('/images/dumpsters/truck1.jpg')" }} aria-label="View on Instagram"></a>
+                <div className="sb-ig-post-actions">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                  </svg>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                  </svg>
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                  </svg>
+                  <svg className="sb-ig-bookmark" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+                  </svg>
+                </div>
+                <div className="sb-ig-post-caption">
+                  <strong>moizedumpsters</strong> Clean loads, on-time drops, and friendly service across the Capital Region. 🚛 <span className="sb-ig-tags">#dumpsterrental #albanyny #capitalregion</span>
+                </div>
+              </div>
+              <a href="https://www.instagram.com/moizedumpsters" target="_blank" rel="noopener noreferrer" className="sb-social-btn sb-social-btn-ig">
+                Follow @moizedumpsters →
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* CONTACT FORM */}
       <section className="sb-contact">
         <div className="sb-section-inner">

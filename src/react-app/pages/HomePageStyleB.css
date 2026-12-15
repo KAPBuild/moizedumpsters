@@ -546,6 +546,223 @@
   }
 }
 
+/* SOCIAL FEED */
+.sb-social {
+  background-color: #f8f7ff;
+}
+
+.sb-social-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.sb-social-card {
+  background: white;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 4px 20px rgba(30, 27, 75, 0.06);
+  border: 1px solid #ece9f7;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.sb-social-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(30, 27, 75, 0.12);
+}
+
+.sb-social-card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.sb-social-card-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e1b4b;
+  line-height: 1.2;
+}
+
+.sb-social-handle {
+  font-size: 14px;
+  color: #64748b;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.sb-social-handle:hover {
+  color: #7c3aed;
+}
+
+.sb-fb-embed {
+  width: 100%;
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #f1f0f7;
+}
+
+.sb-fb-embed iframe {
+  width: 100% !important;
+  max-width: 500px;
+  height: 720px;
+  border: none;
+}
+
+/* Instagram post mock */
+.sb-social-instagram {
+  padding: 0;
+  overflow: hidden;
+}
+
+.sb-ig-post {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  flex-grow: 1;
+}
+
+.sb-ig-post-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid #efefef;
+}
+
+.sb-ig-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  padding: 2px;
+  background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sb-ig-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background: white;
+  padding: 2px;
+  box-sizing: border-box;
+}
+
+.sb-ig-post-userinfo {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  line-height: 1.2;
+}
+
+.sb-ig-username {
+  font-size: 14px;
+  font-weight: 600;
+  color: #262626;
+  text-decoration: none;
+}
+
+.sb-ig-username:hover {
+  color: #7c3aed;
+}
+
+.sb-ig-location {
+  font-size: 12px;
+  color: #737373;
+  margin-top: 2px;
+}
+
+.sb-ig-more {
+  color: #262626;
+  flex-shrink: 0;
+}
+
+.sb-ig-post-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background-size: cover;
+  background-position: center;
+  background-color: #ece9f7;
+  transition: filter 0.3s ease;
+}
+
+.sb-ig-post-image:hover {
+  filter: brightness(1.04);
+}
+
+.sb-ig-post-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px 6px;
+  color: #262626;
+}
+
+.sb-ig-post-actions svg {
+  cursor: default;
+}
+
+.sb-ig-bookmark {
+  margin-left: auto;
+}
+
+.sb-ig-post-caption {
+  padding: 2px 16px 16px;
+  font-size: 14px;
+  color: #262626;
+  line-height: 1.5;
+}
+
+.sb-ig-post-caption strong {
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+.sb-ig-tags {
+  color: #00376b;
+}
+
+.sb-social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 20px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  color: white;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.sb-social-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+  box-shadow: 0 8px 20px rgba(30, 27, 75, 0.15);
+}
+
+.sb-social-btn-fb {
+  background-color: #1877F2;
+}
+
+.sb-social-btn-ig {
+  background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+  margin: 0 16px 16px;
+}
+
 /* CTA */
 .sb-cta {
   background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%);
@@ -1037,6 +1254,7 @@ a.sb-contact-detail-item:hover {
   .sb-reviews-grid { grid-template-columns: 1fr; }
   .sb-contact-grid { grid-template-columns: 1fr; gap: 40px; }
   .sb-contact-form-wrap { padding: 32px; }
+  .sb-social-grid { grid-template-columns: 1fr; gap: 24px; }
 }
 
 .sb-hero-parallax-bg {
@@ -1141,4 +1359,6 @@ a.sb-contact-detail-item:hover {
   .sb-cta-title { font-size: 30px; }
   .sb-form-row { grid-template-columns: 1fr; }
   .sb-contact-form-wrap { padding: 24px 20px; }
+  .sb-social-card { padding: 20px; }
+  .sb-fb-embed iframe { height: 600px; }
 }

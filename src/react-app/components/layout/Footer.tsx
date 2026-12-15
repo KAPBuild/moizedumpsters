@@ -84,22 +84,18 @@ export const Footer = () => {
           <div>
             <h3 className="footer-heading">CONNECT WITH US</h3>
             <div className="social-icons">
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Facebook">
-                <svg width="40" height="40" viewBox="0 0 40 40" fill="white">
-                  <circle cx="20" cy="20" r="19" fill="none" stroke="white" strokeWidth="1" />
-                  <path d="M20 8c6.627 0 12 5.373 12 12s-5.373 12-12 12S8 26.627 8 20 13.373 8 20 8zm-2 10h-2v8h2v-8zm0-3c-.552 0-1-.448-1-1s.448-1 1-1 1 .448 1 1-.448 1-1 1zm4 11h-2v-4.5c0-1.1-.9-2-2-2s-2 .9-2 2V26h-2v-8h2v1c.45-.75 1.4-2 3-2 2.2 0 4 1.8 4 4v5z" />
+              <a href="https://www.facebook.com/moizedumpsters" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Facebook">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="20" cy="20" r="19" fill="none" stroke="white" strokeWidth="1.5" />
+                  <path d="M22.5 14.5h2.5V11h-3c-2.76 0-5 2.24-5 5v2.5h-2.5V22h2.5v8h3.5v-8h2.5l.5-3.5h-3V16c0-.83.67-1.5 1.5-1.5z" fill="white" />
                 </svg>
               </a>
-              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Twitter">
-                <svg width="40" height="40" viewBox="0 0 40 40" fill="white">
-                  <circle cx="20" cy="20" r="19" fill="none" stroke="white" strokeWidth="1" />
-                  <path d="M28 11.3c-1 .4-2 .7-3.2.8 1.1-.7 2-1.8 2.4-3.1-1.1.6-2.3 1-3.6 1.2-1-.9-2.4-1.5-4-1.5-3 0-5.5 2.4-5.5 5.5 0 .4 0 .9.1 1.3-4.6-.2-8.7-2.4-11.4-5.8-.5.8-.8 1.8-.8 2.8 0 1.9 1 3.6 2.4 4.6-1 0-1.9-.3-2.7-.8v.1c0 2.7 1.9 4.9 4.4 5.4-.5.1-1 .2-1.5.2-.4 0-.7 0-1-.1.7 2.1 2.7 3.7 5.2 3.7-1.9 1.5-4.3 2.3-6.8 2.3-.4 0-.9 0-1.3-.1 2.4 1.6 5.3 2.5 8.3 2.5 10 0 15.4-8.3 15.4-15.4 0-.2 0-.4 0-.7 1.1-.8 2-1.8 2.8-2.9z" />
-                </svg>
-              </a>
-              <a href="https://yelp.com" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Yelp">
-                <svg width="40" height="40" viewBox="0 0 40 40" fill="white">
-                  <circle cx="20" cy="20" r="19" fill="none" stroke="white" strokeWidth="1" />
-                  <path d="M20 10c5.5 0 10 4.5 10 10s-4.5 10-10 10-10-4.5-10-10 4.5-10 10-10zm1.5 7h-3l-.5 1.5 1 2 1-2 1.5-1.5z" />
+              <a href="https://www.instagram.com/moizedumpsters" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Instagram">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="20" cy="20" r="19" fill="none" stroke="white" strokeWidth="1.5" />
+                  <rect x="12" y="12" width="16" height="16" rx="4.5" ry="4.5" fill="none" stroke="white" strokeWidth="1.8" />
+                  <circle cx="20" cy="20" r="3.8" fill="none" stroke="white" strokeWidth="1.8" />
+                  <circle cx="25.2" cy="14.8" r="1.1" fill="white" />
                 </svg>
               </a>
             </div>
