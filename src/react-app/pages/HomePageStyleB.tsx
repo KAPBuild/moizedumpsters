@@ -437,9 +437,9 @@ export const HomePageStyleB = () => {
               <div className="sb-fb-embed">
                 <iframe
                   title="Moize Dumpsters on Facebook"
-                  src={`https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fmoizedumpsters&tabs=timeline&width=${fbPluginWidth}&height=720&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true`}
+                  src={`https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fmoizedumpsters&tabs=timeline&width=${fbPluginWidth}&height=999&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true`}
                   width={fbPluginWidth}
-                  height="720"
+                  height="999"
                   style={{ border: 'none', overflow: 'hidden' }}
                   scrolling="no"
                   frameBorder="0"
